@@ -1,4 +1,4 @@
-package vn.edu.vhu.ltdd.a9_211a290018;
+package vn.edu.vhu.ltdd.a11dialog;
 
 public class MonAn {
     private String ten;
@@ -11,12 +11,16 @@ public class MonAn {
         this.moTa = moTa;
         this.gia = gia;
         this.anhResId = anhResId;
+
     }
 
     public String getTen() { return ten; }
     public String getMoTa() { return moTa; }
     public int getGia() { return gia; }
     public int getAnhResId() { return anhResId; }
+    public void setTen(String ten) { this.ten = ten; }
+    public void setMoTa(String moTa) { this.moTa = moTa; }
+    public void setGia(int gia) { this.gia = gia; }
 
     //định dạng tiền tệ: 45000 -> "45.000"
     public static String dinhDangGia(int gia) {

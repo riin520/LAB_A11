@@ -1,4 +1,4 @@
-package vn.edu.vhu.ltdd.a9_211a290018;
+package vn.edu.vhu.ltdd.a11dialog;
 
 
 
@@ -25,7 +25,7 @@ public class MonAnAdapter extends BaseAdapter {
     private final Context context;
     private final List<MonAn> danhSach;
     private final LayoutInflater inflater;
-    private static final String TAG = "A9_211a290018";
+    private static final String TAG = "A11_211a290018";
 
     public MonAnAdapter(Context context, List<MonAn> danhSach) {
         this.context = context;

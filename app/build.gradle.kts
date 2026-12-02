@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "vn.edu.vhu.ltdd.a9_211a290018"
+    namespace = "vn.edu.vhu.ltdd.a11dialog"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "vn.edu.vhu.ltdd.a9_211a290018"
+        applicationId = "vn.edu.vhu.ltdd.a11dialog"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
